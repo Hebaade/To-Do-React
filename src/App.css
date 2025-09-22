@@ -1,0 +1,186 @@
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #f8f4ec 0%, #e9dcc7 100%);
+    background-repeat: repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background: #f5e9da;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    padding: 2rem 0 1rem 0;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.header h1 {
+    color: #a67c52;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.header div {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.todo-container {
+    max-width: min(95vw, 500px);
+    margin: 0 auto;
+    background: #f8f4ec;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(166, 124, 82, 0.08);
+    padding: 2rem;
+}
+
+.add-task {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.add-task input {
+    flex: 1;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    border: 1px solid #eee;
+    font-size: 1rem;
+}
+
+.add-task button,
+.edit-buttons button {
+    background: #a67c52;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.add-task button:hover {
+    background: #8d6e4a;
+}
+
+.btn {
+    background: #a67c52;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.5rem;
+    font-size: 0.75rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.edit-buttons {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.todo-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.todo-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    padding: 0.75rem 1rem;
+    box-shadow: 0 2px 8px rgba(166, 124, 82, 0.12);
+    flex-wrap: wrap;
+}
+
+.edit-div {
+    width: 75%;
+}
+
+.edit-div input {
+    width: 90%;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    border: 1px solid #eee;
+    font-size: 1rem;
+}
+
+
+   /*Custom Checkbox*/
+
+.custom-checkbox {
+    position: relative;
+    width: 20px;
+    height: 20px;
+    margin-right: 12px;
+    display: flex;
+    align-items: center;
+}
+
+.custom-checkbox input[type="checkbox"] {
+    opacity: 0;
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    cursor: pointer;
+}
+
+.custom-checkbox .checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 20px;
+    width: 20px;
+    background: #e9dcc7;
+    border-radius: 6px;
+    border: 2px solid #a67c52;
+    transition: background 0.2s, border 0.2s;
+    box-sizing: border-box;
+}
+
+.custom-checkbox input[type="checkbox"]:checked ~ .checkmark {
+    background: #c2b09e;
+    border-color: #a67c52;
+}
+
+.custom-checkbox .checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+
+.custom-checkbox input[type="checkbox"]:checked ~ .checkmark:after {
+    display: block;
+}
+
+.custom-checkbox .checkmark:after {
+    left: 5px;
+    top: 2px;
+    width: 5px;
+    height: 10px;
+    border: solid #fff;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+@media  (max-width: 750px) {
+    
+
+    .add-task input {
+       width: 80%;
+    }
+}
